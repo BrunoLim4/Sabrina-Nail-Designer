@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sabrina Nail Designer</title>
+<link rel="icon" type="image/png" href="logo.jpeg">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #000;
+  color: #fff;
+  overflow-x: hidden;
+}
+
+:root {
+  --gold: #d4af37;
+  --card: #111;
+}
+
+/* ================= HEADER ================= */
+header {
+  padding: 20px 24px;
+  background: rgba(0, 0, 0, 0.85);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid rgba(212, 175, 55, 0.15);
+}
+
+.header-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+header h1 {
+  color: var(--gold);
+  font-size: 1.8rem;
+  font-weight: 500;
+  letter-spacing: 6px;
+  text-transform: uppercase;
+}
+
+
+/* ================= HERO ================= */
+.hero {
+  min-height: 90vh;
+  background: linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.8)),
+  url("sabrina1.jpeg") center / cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+}
+
+
+.hero h2 {
+  font-size: 2.2rem;
+}
+
+.hero span {
+  color: var(--gold);
+}
+
+.hero p {
+  margin: 16px 0;
+  color: #ddd;
+}
+
+.hero a {
+  display: inline-block;
+  padding: 16px 36px;
+  background: var(--gold);
+  color: #000;
+  border-radius: 40px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+/* ================= BENEFÍCIOS ================= */
+.benefits {
+  padding: 40px 20px;
+  display: grid;
+  gap: 20px;
+}
+
+.benefit {
+  background: var(--card);
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid rgba(212,175,55,.3);
+}
+
+.benefit img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.benefit-content {
+  padding: 20px;
+  text-align: center;
+}
+
+.benefit h3 {
+  color: var(--gold);
+  margin-bottom: 8px;
+}
+
+/* ================= CARROSSEL ================= */
+.catalog {
+  padding: 40px 0;
+}
+
+.catalog h2 {
+  text-align: center;
+  color: var(--gold);
+  margin-bottom: 24px;
+}
+
+.carousel {
+  overflow: hidden;
+}
+
+.track {
+  display: flex;
+  transition: transform .5s ease;
+}
+
+.card {
+  min-width: 85%;
+  padding: 0 10px;
+}
+
+.card-inner {
+  background: var(--card);
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid rgba(212,175,55,.3);
+}
+
+.card img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 20px;
+  text-align: center;
+}
+
+.card-content h3 {
+  color: var(--gold);
+}
+
+.price {
+  margin: 10px 0;
+  font-size: 1rem;
+}
+
+.card-content a {
+  display: inline-block;
+  padding: 10px 26px;
+  background: var(--gold);
+  color: #000;
+  border-radius: 20px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+/* ================= DOTS ================= */
+.dots {
+  display: flex;
+  justify-content: center;
+  margin-top: 16px;
+  gap: 8px;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #555;
+}
+
+.dot.active {
+  background: var(--gold);
+}
+
+/* ================= PROVA SOCIAL ================= */
+.social {
+  padding: 50px 20px;
+  background: linear-gradient(rgba(0,0,0,.7), rgba(0,0,0,.9)),
+  url("unha1.png") center/cover;
+  text-align: center;
+}
+
+.social h2 {
+  color: var(--gold);
+  margin-bottom: 12px;
+}
+
+/* ================= CTA FINAL ================= */
+.cta {
+  padding: 60px 20px;
+  background: linear-gradient(rgba(0,0,0,.7), rgba(0,0,0,.9)),
+  url("https://images.unsplash.com/photo-1610992015734-3d7d4c70c7b4") center/cover;
+  text-align: center;
+}
+
+.cta h2 {
+  font-size: 2.2rem;
+}
+
+.cta span {
+  color: var(--gold);
+}
+
+.cta a {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 18px 40px;
+  background: var(--gold);
+  color: #000;
+  font-weight: bold;
+  border-radius: 50px;
+  text-decoration: none;
+}
+
+/* ================= DESKTOP ================= */
+@media(min-width:768px) {
+  .benefits {
+    grid-template-columns: repeat(3,1fr);
+  }
+  .card {
+    min-width: 33.33%;
+  }
+}
+
+.footer {
+  background: #000;
+  border-top: 1px solid rgba(212, 175, 55, 0.15);
+  padding: 24px 16px;
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  text-align: center;
+}
+
+.footer p {
+  font-size: 0.8rem;
+  color: #9a9a9a;
+  letter-spacing: 0.3px;
+}
+
+.footer strong {
+  color: var(--gold);
+  font-weight: 500;
+}
+
+.footer a {
+  color: var(--gold);
+  text-decoration: none;
+}
+
+.footer a:hover {
+  opacity: 0.85;
+}
+
+/* Desktop */
+@media (min-width: 768px) {
+  .footer-content {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}
+
+
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="header-container">
+    <h1>Nail Designer
+    </h1>
+  </div>
+</header>
+
+
+<section class="hero">
+  <div>
+    <h2>Unhas <span>perfeitas</span> para mulheres exigentes</h2>
+    <p>Luxo, durabilidade e beleza em cada detalhe</p>
+      <a href="https://wa.me/557781539032?" target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+  </div>
+</section>
+
+<section class="benefits">
+  <div class="benefit">
+    <img src="unha3.jpeg">
+    <div class="benefit-content">
+      <h3>Alta Durabilidade</h3>
+      <p>Unhas impecáveis por semanas</p>
+    </div>
+  </div>
+
+  <div class="benefit">
+    <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371">
+    <div class="benefit-content">
+      <h3>Design Exclusivo</h3>
+      <p>Criações personalizadas</p>
+    </div>
+  </div>
+
+  <div class="benefit">
+   <img 
+  src="sabrina3.jpeg" 
+  alt="Unhas decoradas de luxo">
+
+    <div class="benefit-content">
+     <h3>Atendimento Especial</h3>
+    <p>Um cuidado feito do início ao fim</p>
+    </div>
+  </div>
+</section>
+
+<section class="catalog">
+  <h2>Serviços Mais Procurados</h2>
+
+  <div class="carousel">
+    <div class="track" id="track">
+
+      <div class="card">
+        <div class="card-inner">
+          <img src="alongamento .jpeg">
+          <div class="card-content">
+            <h3>Alongamento</h3>
+            <p>Aspecto natural e estrutura perfeita</p>
+           <div class="price">Aplicação R$ 90 </div>
+            <div class="price">Manutenção R$ 60 </div>
+            <a 
+            href="https://wa.me/557781539032?text=Olá!%20Gostaria%20de%20agendar%20um%20horário%20para%20Alongamento."
+            target="_blank"
+            rel="noopener"
+            >
+            Agendar
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-inner">
+          <img src="banho de gel.jpeg">
+          <div class="card-content">
+            <h3>Banho de Gel</h3>
+            <p>Durabilidade e brilho</p>
+           <div class="price">Aplicação R$ 60 </div>
+            <div class="price">Manutenção R$ 45 </div>
+       <a 
+            href="https://wa.me/557781539032?text=Olá!%20Gostaria%20de%20agendar%20um%20horário%20para%20Banho%20de%20Gel."
+            target="_blank"
+            rel="noopener"
+            >
+            Agendar
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-inner">
+          <img src="esmaltação em gel.jpeg">
+          <div class="card-content">
+            <h3>Esmaltação em Gel</h3>
+            <p>Praticidade e durabilidade</p>
+            <div class="price">Aplicação R$ 25 </div>
+          <a 
+            href="https://wa.me/557781539032?text=Olá!%20Gostaria%20de%20agendar%20um%20horário%20para%20Esmaltação%20em%20Gel."
+            target="_blank"
+            rel="noopener"
+            >
+            Agendar
+            </a>
+          </div>
+        </div>
+      </div>
+
+       <div class="card">
+        <div class="card-inner">
+          <img src="esmaltação em gel pe.jpeg">
+          <div class="card-content">
+            <h3>Esmaltação em Gel Pé</h3>
+            <p>Aspecto natural e estrutura perfeita</p>
+            <div class="price">R$ 25</div>
+            <a href="https://wa.me/557781539032?text=Olá!%20Gostaria%20de%20agendar%20um%20horário%20para%20Esmaltação%20em%20Gel Pé." target="_blank" rel="noopener">Agendar</a>
+          </div>
+        </div>
+      </div>
+
+
+    </div>
+  </div>
+
+  <div class="dots" id="dots"></div>
+</section>
+
+<section class="social">
+  <h2>Mais de 200 clientes satisfeitas</h2>
+  <p>⭐⭐⭐⭐⭐ Avaliação máxima</p>
+</section>
+
+<section class="cta">
+  <h2>Agende agora e <span>transforme suas unhas</span></h2>
+  <a href="https://wa.me/557781539032?" target="_blank" rel="noopener">Quero meu horário</a>
+</section>
+
+<footer class="footer">
+  <div class="footer-content">
+    <p class="footer-brand">
+      Vitoria da Conquista - BA
+    </p>
+
+    <p class="footer-social">
+      <a href="https://instagram.com/seuinstagram" target="_blank" rel="noopener">
+        @flxche
+      </a>
+    </p>
+
+    <p class="footer-location">
+        by <strong>flxche</strong>
+      
+    </p>
+  </div>
+</footer>
+
+
+<script>
+const track = document.getElementById('track');
+const dotsContainer = document.getElementById('dots');
+let index = 0;
+const cards = document.querySelectorAll('.card');
+
+cards.forEach((_, i) => {
+  const dot = document.createElement('div');
+  dot.classList.add('dot');
+  if(i === 0) dot.classList.add('active');
+  dotsContainer.appendChild(dot);
+});
+
+const dots = document.querySelectorAll('.dot');
+
+function update() {
+  const width = cards[0].offsetWidth;
+  track.style.transform = `translateX(-${index * width}px)`;
+  dots.forEach(d => d.classList.remove('active'));
+  dots[index].classList.add('active');
+}
+
+setInterval(() => {
+  index = (index + 1) % cards.length;
+  update();
+}, 4000);
+</script>
+
+</body>
+</html>
